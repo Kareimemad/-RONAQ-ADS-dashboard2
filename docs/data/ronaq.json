@@ -1,6 +1,6 @@
 {
   "label": "RONAQ",
-  "updated_at": "2026-12-15 16:27:16 UTC",
+  "updated_at": "2026-12-16 07:53:19 UTC",
   "days": [
     {
       "date": "2026-07-28",
@@ -1526,32 +1526,43 @@
       "orders": 27,
       "value": 20862.0,
       "reach": 26908,
-      "impressions": 35220,
+      "impressions": 35222,
       "roas": 7.964,
       "cpp": 97.02,
       "cpm": 97.36
     },
     {
       "date": "2026-12-14",
-      "spend": 2246.01,
-      "orders": 25,
+      "spend": 2248.31,
+      "orders": 27,
       "value": 19877.0,
-      "reach": 22890,
-      "impressions": 30734,
-      "roas": 8.85,
-      "cpp": 89.84,
-      "cpm": 98.12
+      "reach": 22901,
+      "impressions": 30775,
+      "roas": 8.841,
+      "cpp": 83.27,
+      "cpm": 98.18
     },
     {
       "date": "2026-12-15",
-      "spend": 1511.63,
-      "orders": 17,
-      "value": 13959.0,
-      "reach": 13646,
-      "impressions": 18695,
-      "roas": 9.234,
-      "cpp": 88.92,
-      "cpm": 110.77
+      "spend": 2299.47,
+      "orders": 26,
+      "value": 20744.0,
+      "reach": 21583,
+      "impressions": 30412,
+      "roas": 9.021,
+      "cpp": 88.44,
+      "cpm": 106.54
+    },
+    {
+      "date": "2026-12-16",
+      "spend": 790.69,
+      "orders": 18,
+      "value": 13330.0,
+      "reach": 8328,
+      "impressions": 9780,
+      "roas": 16.859,
+      "cpp": 43.93,
+      "cpm": 94.94
     }
   ]
 }

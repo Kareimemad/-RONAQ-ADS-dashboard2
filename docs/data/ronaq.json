@@ -1,6 +1,6 @@
 {
   "label": "RONAQ",
-  "updated_at": "2026-12-28 18:42:08 UTC",
+  "updated_at": "2026-12-29 02:13:20 UTC",
   "days": [
     {
       "date": "2026-07-28",
@@ -1676,25 +1676,36 @@
     },
     {
       "date": "2026-12-27",
-      "spend": 3915.38,
+      "spend": 3917.86,
       "orders": 50,
       "value": 42560.0,
-      "reach": 35194,
-      "impressions": 51890,
-      "roas": 10.87,
-      "cpp": 78.31,
-      "cpm": 111.25
+      "reach": 35271,
+      "impressions": 51917,
+      "roas": 10.863,
+      "cpp": 78.36,
+      "cpm": 111.08
     },
     {
       "date": "2026-12-28",
-      "spend": 2731.16,
-      "orders": 34,
-      "value": 27101.0,
-      "reach": 28472,
-      "impressions": 38018,
-      "roas": 9.923,
-      "cpp": 80.33,
-      "cpm": 95.92
+      "spend": 3369.55,
+      "orders": 40,
+      "value": 32396.0,
+      "reach": 34588,
+      "impressions": 47758,
+      "roas": 9.614,
+      "cpp": 84.24,
+      "cpm": 97.42
+    },
+    {
+      "date": "2026-12-29",
+      "spend": 531.96,
+      "orders": 11,
+      "value": 8818.0,
+      "reach": 6724,
+      "impressions": 7713,
+      "roas": 16.576,
+      "cpp": 48.36,
+      "cpm": 79.11
     }
   ]
 }

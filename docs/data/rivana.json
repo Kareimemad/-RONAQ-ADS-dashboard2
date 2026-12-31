@@ -1,6 +1,6 @@
 {
   "label": "RIVANA",
-  "updated_at": "2026-12-30 21:52:28 UTC",
+  "updated_at": "2026-12-31 02:15:43 UTC",
   "days": [
     {
       "date": "2026-07-29",
@@ -1691,21 +1691,32 @@
       "orders": 48,
       "value": 41690.0,
       "reach": 49380,
-      "impressions": 66936,
+      "impressions": 66943,
       "roas": 10.439,
       "cpp": 83.2,
       "cpm": 80.87
     },
     {
       "date": "2026-12-30",
-      "spend": 4205.57,
-      "orders": 56,
-      "value": 48395.0,
-      "reach": 54903,
-      "impressions": 75896,
-      "roas": 11.507,
-      "cpp": 75.1,
-      "cpm": 76.6
+      "spend": 4325.37,
+      "orders": 58,
+      "value": 50535.0,
+      "reach": 57064,
+      "impressions": 78084,
+      "roas": 11.683,
+      "cpp": 74.58,
+      "cpm": 75.8
+    },
+    {
+      "date": "2026-12-31",
+      "spend": 667.34,
+      "orders": 5,
+      "value": 4600.0,
+      "reach": 11179,
+      "impressions": 12466,
+      "roas": 6.893,
+      "cpp": 133.47,
+      "cpm": 59.7
     }
   ]
 }

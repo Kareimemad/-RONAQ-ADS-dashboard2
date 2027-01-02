@@ -1,6 +1,6 @@
 {
   "label": "RONAQ",
-  "updated_at": "2027-01-01 22:35:20 UTC",
+  "updated_at": "2027-01-02 03:09:14 UTC",
   "days": [
     {
       "date": "2026-07-28",
@@ -1731,6 +1731,17 @@
     },
     {
       "date": "2027-01-01",
+      "spend": 0.0,
+      "orders": 0,
+      "value": 0.0,
+      "reach": 0,
+      "impressions": 0,
+      "roas": 0.0,
+      "cpp": 0.0,
+      "cpm": 0.0
+    },
+    {
+      "date": "2027-01-02",
       "spend": 0.0,
       "orders": 0,
       "value": 0.0,
